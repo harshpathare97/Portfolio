@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A creative portfolio showcasing my work and projects.">
+    <title>Harsh Pathare - Full Stack Developer</title>
+    <link rel="icon" href="/Portfolio/images/favicon.ico" type="image/x-icon">
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <style>
+        /* Custom styles for animation */
+        .animate-fade-in {
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            0% {
+                opacity: 0;
+            }
+            100% {
+                opacity: 1;
+            }
+        }
+
+        /* Smooth scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+  <link rel="stylesheet" crossorigin href="/Portfolio/assets/index-B4JDeuhY.css">
+</head>
+<body class="bg-gray-900 text-white font-sans">
+
+    <!-- Navbar -->
+    <nav id="navbar" class="bg-gradient-to-r from-blue-600 to-purple-800 shadow-md py-4 sticky top-0 z-50 transition-colors duration-300">
+        <div class="absolute inset-0 bg-black opacity-30"></div>
+        <div class="container mx-auto flex justify-between items-center px-6 relative z-10">
+            <a href="\" class="text-2xl font-semibold text-white">Harsh Pathare</a>
+            <ul class="flex space-x-6">
+                <li><a href="#about" class="text-gray-300 hover:text-gray-100">About</a></li>
+                <li><a href="#projects" class="text-gray-300 hover:text-gray-100">Projects</a></li>
+                <li><a href="#contact" class="text-gray-300 hover:text-gray-100">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="h-screen bg-cover bg-center relative flex items-center justify-center text-center bg-gradient-to-r from-blue-600 to-purple-800">
+        <div class="absolute inset-0 bg-black opacity-50"></div>
+        <div class="text-white z-10 space-y-6">
+            <img src="/Portfolio/images/my_pic.JPG" alt="Harsh" class="w-51 h-51 rounded-full mx-auto border-4 border-yellow-400 object-cover" loading="lazy">            
+            <h1 class="text-5xl font-bold animate-fade-in">Hello, I'm</h1>
+            <h1 class="text-5xl font-bold animate-fade-in">Harsh Bhanudas Pathare</h1>
+            <p class="text-xl animate-fade-in">A passionate mern & next.js developer</p>
+            <div class="space-x-4">
+                <a href="#contact" class="bg-yellow-400 text-black py-2 px-6 rounded-full hover:bg-yellow-500 transition duration-300 animate-fade-in">Get in Touch</a>
+                <a href="#projects" class="bg-yellow-400 text-black py-2 px-6 rounded-full hover:bg-yellow-500 transition duration-300 animate-fade-in">View Projects</a>
+            </div>
+        </div>    
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-gray-800 text-center" data-aos="fade-up" data-aos-delay="100">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-yellow-400 mb-4">About Me</h2>
+            <p class="text-lg text-gray-300 mb-8">
+                I'm a mern & next.js developer with experience in both front-end and back-end technologies. I specialize in creating beautiful, user-friendly, and responsive websites and applications.
+            </p>
+            
+            <!-- Skills Mentioned in Text -->
+            <p class="text-lg text-gray-300 mb-8">
+                I have a strong foundation in <strong class="text-yellow-400">HTML</strong>, <strong class="text-yellow-400">CSS</strong>, and <strong class="text-yellow-400">JavaScript</strong>, and I'm proficient with frameworks like <strong class="text-yellow-400">React.js</strong> and <strong class="text-yellow-400">Next.js</strong>. On the backend, I work with <strong class="text-yellow-400">Node.js</strong> and <strong class="text-yellow-400">Express.js</strong>, while using databases such as <strong class="text-yellow-400">MongoDB</strong> and <strong class="text-yellow-400">SQL</strong> for data management. Additionally, I am skilled in styling with <strong class="text-yellow-400">Tailwind CSS</strong> and version control using <strong class="text-yellow-400">Git</strong>.
+            </p>
+
+            <p class="text-lg text-gray-300 mb-8">
+                I am always eager to learn new technologies and continually strive to improve my skills in building robust, scalable, and high-performance applications.
+            </p>
+        </div>
+    </section>
+
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 bg-gray-700" data-aos="fade-up">
+        <div class="container mx-auto text-center px-6">
+            <h2 class="text-4xl font-bold text-yellow-400 mb-8">My Projects</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-gray-600 p-6 rounded-lg shadow-lg hover:scale-105 transition-transform duration-300">
+                    <h3 class="text-2xl text-yellow-400 mb-4">Convo - Chat App</h3>
+                    <p class="text-gray-300">Convo is a modern chat web application designed to provide a secure and seamless messaging experience. It uses OAuth authentication to ensure safe user sign-in and supports Progressive Web App (PWA) features, allowing users to install the app and enjoy an app-like experience across devices. Built with performance and scalability in mind, Convo delivers fast, reliable, and user-friendly real-time communication on the web.</p><br>
+                    <a href="https://convo-chat-app-five.vercel.app" target="_blank" class="bg-yellow-400 text-black py-2 px-6 rounded-full hover:bg-yellow-500 transition duration-300">View Project</a>
+                </div>
+                <div class="bg-gray-600 p-6 rounded-lg shadow-lg hover:scale-105 transition-transform duration-300">
+                    <h3 class="text-2xl text-yellow-400 mb-4">MoneyLog</h3>
+                    <p class="text-gray-300">MoneyLog is a native mobile application built with React Native that helps users log and manage their income and expenses efficiently. The app provides a detailed financial summary showing totals grouped by category, giving users clear insights into their spending patterns. It also allows users to download monthly reports, making it easy to review and organize personal finances through a clean and intuitive interface.</p><br>
+                    <a href="downloads/MoneyLog.apk" target="_blank" class="bg-yellow-400 text-black py-2 px-6 rounded-full hover:bg-yellow-500 transition duration-300">Download APK</a>
+                </div>
+                <div class="bg-gray-600 p-6 rounded-lg shadow-lg hover:scale-105 transition-transform duration-300">
+                    <h3 class="text-2xl text-yellow-400 mb-4">TrackMyGains</h3>
+                    <p class="text-gray-300">Developed TrackMyGains, a fitness tracking app that helps users monitor their workout progress. Utilized Next.js for server-side rendering to improve SEO and page load speed. Implemented secure JWT authentication for user privacy and data protection. Integrated data visualization tools to display performance improvements. Deployed the app on Vercel to ensure scalability, high performance.</p><br>
+                    <a href="https://track-my-gains.vercel.app" target="_blank" class="bg-yellow-400 text-black py-2 px-6 rounded-full hover:bg-yellow-500 transition duration-300">View Project</a>
+                </div>
+                <div class="bg-gray-600 p-6 rounded-lg shadow-lg hover:scale-105 transition-transform duration-300">
+                    <h3 class="text-2xl text-yellow-400 mb-4">iNotebook</h3>
+                    <p class="text-gray-300">Developed a cloud-based notes app using the MERN stack (MongoDB, Express.js, React.js, Node.js) for secure note management. Implemented JWT authentication for login and session control. Utilized React Context API for global state management and created RESTful APIs for CRUD operations. Deployed the app to the cloud, optimizing for scalability and performance.</p><br>
+                    <a href="https://i-notebook-rust-rho.vercel.app" target="_blank" class="bg-yellow-400 text-black py-2 px-6 rounded-full hover:bg-yellow-500 transition duration-300">View Project</a>
+                </div>
+                <div class="bg-gray-600 p-6 rounded-lg shadow-lg hover:scale-105 transition-transform duration-300">
+                    <h3 class="text-2xl text-yellow-400 mb-4">Textutlis</h3>
+                    <p class="text-gray-300">Convert text into uppercase, lowercase, capitalize, or sentence case with the click of a button.
+                        Remove extra spaces from the input text.
+                        Find and replace specific words or phrases in the text.
+                        Implemented a dark theme mode, allowing users to switch between light and dark modes for improved accessibility and user experience.
+                        Users can easily copy text to the clipboard with a simple click.</p><br>
+                        <a href="https://harshpathare97.github.io/Textutlis" target="_blank" class="bg-yellow-400 text-black py-2 px-6 rounded-full hover:bg-yellow-500 transition duration-300">View Project</a>
+                </div>
+                <div class="bg-gray-600 p-6 rounded-lg shadow-lg hover:scale-105 transition-transform duration-300">
+                    <h3 class="text-2xl text-yellow-400 mb-4">Face Recognition Attendance System</h3>
+                    <p class="text-gray-300">Developed a Face Recognition Attendance System using Python, automating attendance tracking for classrooms or organizations. Integrated a backend MSSQL database to store attendance data and implemented a user-friendly Tkinter frontend. Ensured accurate attendance marking with error handling, reducing manual effort and minimizing errors.</p><br>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gray-800 text-center" data-aos="fade-up">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-yellow-400 mb-4">Contact Me</h2>
+            <p class="text-lg text-gray-300 mb-8">Whether you have a project in mind, a question, or just want to connect, feel free to reach out!</p>
+            <a href="mailto:hpathare97@gmail.com" class="bg-yellow-400 text-black py-2 px-6 rounded-full hover:bg-yellow-500 transition duration-300">Send an Email</a>
+        </div>
+    </section>
+
+    
+    <!-- Footer -->
+    <footer class="bg-gray-900 py-4 text-center">
+        <p class="text-gray-400">&copy; 2025 Harsh Bhanudas Pathare. All rights reserved.</p>
+        <div class="space-x-6">
+            <a href="https://github.com/harshpathare97" target="_blank" class="text-gray-400 hover:text-yellow-400 transition duration-300">
+                <i class="fab fa-github text-2xl"></i> GitHub
+            </a>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize AOS animation library
+        AOS.init();
+    </script>
+</body>
+</html>
